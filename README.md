@@ -9,7 +9,7 @@
 * **Control de Versiones:** Git & GitHub
 
 ## 💻 Proyectos Destacados
-* **[sistema-entregas](https://github.com/anyel-dev17/sistema-entregas):** Sistema para la gestión operativa y control de entregas a beneficiarios. Desarrollado con una interfaz interactiva en React y un backend administrativo optimizado.
+* **sistema-entregas:** Sistema para la gestión operativa y control de entregas a beneficiarios. Desarrollado con una interfaz interactiva en React y un backend administrativo optimizado.
 
 ---
 Conéctate conmigo en [LinkedIn](https://linkedin.com/in/mariangel-correa-garcia-9a56b9335) o explora mis repositorios para ver mi código. ⚡
